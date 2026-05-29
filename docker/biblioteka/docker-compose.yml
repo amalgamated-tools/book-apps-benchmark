@@ -1,6 +1,6 @@
 services:
   biblioteka:
-    image: docker pull ghcr.io/amalgamated-tools/biblioteka:sha-126235c
+    image: ghcr.io/amalgamated-tools/biblioteka:sha-126235c
     container_name: biblioteka_loadtest
     ports:
       - "8080:8080"

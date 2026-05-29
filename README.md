@@ -188,7 +188,7 @@ Keep things fair: **stop all other app containers before starting the one you ar
 # Example: benchmark Kavita with 10K books
 
 # 0. Stop only benchmark stacks (safe: does not touch unrelated containers)
-for app in bookorbit grimmory kavita komga stump calibre-web-automated; do
+for app in biblioteka grimmory kavita komga stump calibre-web-automated; do
   docker compose -f "docker/$app/docker-compose.yml" down -v --remove-orphans 2>/dev/null || true
 done
 
